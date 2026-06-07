@@ -1,0 +1,6 @@
+{
+  "name": "URL Shortener Dashboard",
+  "description": "A modern and sleek URL Shortener Dashboard that lets you shorten, edit, and delete links while tracking real-time visitor analytics and click counts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
